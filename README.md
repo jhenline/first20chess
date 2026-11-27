@@ -11,8 +11,8 @@ same data.
 - **User accounts** – email + password sign-in; your progress and settings are
   stored server-side and sync across devices.
 - **Curated openings** with main lines and common opponent variations:
-  London System, Dutch Defense (Leningrad), Italian Game, Caro-Kann, and the
-  Queen's Gambit. Each is authored as a move tree so the trainer knows the
+  London System, Dutch Defense (Leningrad), Italian Game, Polerio Defense
+  (vs Fried Liver), Caro-Kann, and the Queen's Gambit. Each is authored as a move tree so the trainer knows the
   "book" and can detect deviations.
 - **Drill mode** – step through a line playing your side; the opponent answers
   with book moves. Wrong moves are flagged with the correct continuation and you
